@@ -1,0 +1,4 @@
+# Ignore compiled files
+bin/
+# Ignore Vscode settings
+.vscode/
